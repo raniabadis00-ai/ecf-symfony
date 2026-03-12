@@ -1,0 +1,31 @@
+body {
+    background: white;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 16px;
+    background-color: #0d6efd;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+}
+
+.btn:hover {
+    background-color: #0b5ed7;
+}
+
+
+/*.navbar-brand {*/
+/*    color: bold;*/
+/*}*/
+
+.task-card{
+    border-radius:30px;
+    background: #9ce1c2;
+}
+
+
+
+
